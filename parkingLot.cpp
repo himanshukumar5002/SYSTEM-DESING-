@@ -132,12 +132,26 @@ class ParkingLot{
 
 int main(){
         ParkingLot lot;
-         lot.addSlot(1, "car");
-          lot.addSlot(2, "car");
-    lot.addSlot(3, "bike");
-     Vehicle v1("UP123", "car");
-    Vehicle v2("UP456", "car");
-    Vehicle v3("UP789", "bike");
+        lot.addSlot(1, "car");
+        lot.addSlot(2, "car");
+        lot.addSlot(3, "bike");
+        // Vehicle create 
+        Vehicle v1("UP123", "car");
+        Vehicle v2("UP456", "car");
+        Vehicle v3("UP789", "bike");
+     // Park vehicles
+        lot.parkVhicle(&v1);
+        lot.parkVhicle(&v2);
+        lot.parkVhicle(&v3);
+
+    // Randomly remove V1
+        lot.removeVehicle("UP123");
+
+    // Try parking another car
+        Vehicle v4("UP999", "car");
+        lot.parkVhicle(&v4);
+
+    return 0;
 
 
      
